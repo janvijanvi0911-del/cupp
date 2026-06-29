@@ -1,0 +1,10 @@
+from instabot import bot
+
+bot1 = bot()
+
+#login
+bot1.login (username ="" password ="")
+ username = sahil__baba__sr
+pasword sahil sr ronika
+
+
